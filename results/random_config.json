@@ -1,0 +1,67 @@
+{
+  "scoring": "F2 (beta=2), pos_label=1, average=binary",
+  "cv": "StratifiedKFold(5, shuffle, seed 42)",
+  "refit": true,
+  "best_params": {
+    "classifier__n_estimators": 800,
+    "classifier__min_samples_split": 20,
+    "classifier__min_samples_leaf": 5,
+    "classifier__max_features": 0.5,
+    "classifier__max_depth": 4,
+    "classifier__criterion": "gini",
+    "classifier__class_weight": "balanced_subsample"
+  },
+  "best_score": 0.72073635356934,
+  "n_candidates": 60,
+  "search": "RandomizedSearchCV",
+  "n_iter": 60,
+  "space": {
+    "classifier__n_estimators": [
+      100,
+      200,
+      300,
+      500,
+      800
+    ],
+    "classifier__max_depth": [
+      null,
+      4,
+      6,
+      8,
+      12,
+      16,
+      24
+    ],
+    "classifier__min_samples_leaf": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      12,
+      20
+    ],
+    "classifier__min_samples_split": [
+      2,
+      5,
+      10,
+      20
+    ],
+    "classifier__max_features": [
+      "sqrt",
+      "log2",
+      0.2,
+      0.35,
+      0.5
+    ],
+    "classifier__class_weight": [
+      null,
+      "balanced",
+      "balanced_subsample"
+    ],
+    "classifier__criterion": [
+      "gini",
+      "entropy"
+    ]
+  }
+}

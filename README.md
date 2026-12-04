@@ -21,3 +21,8 @@ Make sure you have Python installed in your computer. We strongly recommend [ins
 ### Contributors
 
 This template was built as part of the [4Geeks Python Resources](https://4geeks.com/technology/python) for learning at [4Geeks.com](https://4geeks.com) by [Alejandro Sanchez](https://twitter.com/alesanchezr) and [many other contributors](https://github.com/4GeeksAcademy/python-hello/graphs/contributors).
+
+
+## Churn hyperparameter tuning
+
+See [tuning_report.md](tuning_report.md). Run `pip install -r requirements.txt && python3 tuning.py all`. Outputs go to `results/`.

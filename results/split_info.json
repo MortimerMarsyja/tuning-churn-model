@@ -1,0 +1,11 @@
+{
+  "rows_raw": 7043,
+  "rows_unlabeled_dropped": 0,
+  "n_train": 5634,
+  "n_test": 1409,
+  "train_churn_rate": 0.2653532126375577,
+  "test_churn_rate": 0.2654364797728886,
+  "missing_TotalCharges": 11,
+  "duplicate_feature_rows": 40,
+  "seed": 42
+}
